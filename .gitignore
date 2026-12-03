@@ -24,6 +24,8 @@ exam/.password
 exam/README.md
 exam/scrub_callback.py
 exam/replacements.txt
+# Экзаменационные документы Word (вопросы, билеты) — только для преподавателя
+exam/*.docx
 
 # Local snapshots/archives of the repo — may bundle teacher-only exam files
 *.zip
