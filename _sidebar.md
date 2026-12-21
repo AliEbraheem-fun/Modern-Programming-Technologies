@@ -58,6 +58,7 @@
   - [Темы презентаций для 1-го модуля: Ядро Linux](presentations-linux-kernel.md)
   - [Темы презентаций для 2-го модуля: Паттерны проектирования](presentations-design-patterns.md)
   - [Темы презентаций для 3-го модуля: Spring](presentations-spring.md)
+  - [Темы презентаций для 4-го модуля: Git, CI/CD и Agile](presentations-git-cicd-agile.md)
 
 - **Ресурсы**
   - [Примеры кода на GitHub](https://github.com/AliEbraheem-fun/Modern-Programming-Technologies-Code-Examples)
